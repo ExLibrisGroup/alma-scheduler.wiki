@@ -1,0 +1,1 @@
+Welcome to the online help for the Alma Event Scheduler app.
