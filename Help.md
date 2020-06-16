@@ -6,7 +6,7 @@
   * [General](#general)
   * [Actions](#actions)
 - [Schedule](#schedule)
-  * [Selecting the date & locations](#selecting-the-date---locations)
+  * [Selecting the date & locations](#selecting-the-date--locations)
   * [Adding appointments](#adding-appointments)
   * [Editing appointments](#editing-appointments)
 - [Search](#search)
