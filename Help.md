@@ -31,13 +31,13 @@ Each location supports a name, the capacity, and a color for the scheduling inte
 
 
 ### Notifications
-The scheduling app can send notifications to users when appointments are scheduled. To configure the notifications, select the _Notification_ tab.
+The scheduling app can send notifications to users when appointments are scheduled or cancelled. To configure the notifications, select the _Notification_ tab.
 
-Email and SMS notifications are supported. Enable sending a notification by checking the appropriate checkbox. Then you can set the subject, from name, reply-to-address, default country code for phone numbers, and body of the notification. The body supports replacement text by placing the code in a set of curly brackets, i.e. `{{location}}`. The following replacement codes are available:
+Email and SMS notifications are supported. Enable sending a notification by checking the appropriate checkbox. Then you can set the subject, from name, reply-to-address, default country code for phone numbers, and body of the notification. The body and cancelleation body support replacement text by placing the code in a set of curly brackets, i.e. `{{location}}`. The following replacement codes are available:
 * location
 * startTime
 
-Notifications are sent if the user has an email address or phone number marked as "preferred." Enter a default country code to be added to phone numbers that do not begin with a '+'.
+Notifications are sent if the user has an email address or phone number marked as "preferred." Enter a default country code to be added to phone numbers that do not begin with a '+'. To specify a date format enter the [language code](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) of the desired format. (By default the user's langage will be used.)
 
 ![Configure Notification](images/configuration-notification.png)
 
