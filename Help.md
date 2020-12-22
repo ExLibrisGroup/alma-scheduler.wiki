@@ -25,7 +25,7 @@ Before you use the app for the first time, it must be configured. Configuration 
 ### Locations
 Locations represent any place or resource which can be scheduled. This might include circulation desks, research desks, or study rooms. Since this app uses a calendar interface, resources which can have more than 5 simultaneous users (such as classrooms) are not recommended.
 
-Each location supports a name, the capacity, and a color for the scheduling interface. To add a new location, click the "Add location" button. To remove a location, click the trash icon next to the name.
+Each location supports a name, the capacity, and a color for the scheduling interface. You can also add a reply-to address which will override the setting on the notification configuration. To add a new location, click the "Add location" button. To remove a location, click the trash icon next to the name.
 
 ![Configure Locations](images/configuration-locations.png)
 
@@ -78,6 +78,7 @@ The calendar interface for the selected date will be displayed.
 
 ![Calendar](images/calendar.png)
 
+To print a view of the calendar, click the Print button at the bottom of the calendar.
 
 ### Adding appointments
 To add a new appointment, double click the slot on the calendar of the desired location. The new appointment screen will be displayed. Edit the start time, location, and duration as desired. To select the user, enter the first name, last name or primary ID of the user record. Select the user from the drop down. Then click _Save_ to save the appointment. Once saved, the app will return to the calendar view. If the app is configured to send notifications, an email will be sent to the primary email address of the selected user.
