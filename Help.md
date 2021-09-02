@@ -36,6 +36,7 @@ The scheduling app can send notifications to users when appointments are schedul
 Email and SMS notifications are supported. Enable sending a notification by checking the appropriate checkbox. Then you can set the subject, from name, reply-to-address, default country code for phone numbers, and body of the notification. The body and cancelleation body support replacement text by placing the code in a set of curly brackets, i.e. `{{location}}`. The following replacement codes are available:
 * location
 * startTime
+* duration
 
 Notifications are sent if the user has an email address or phone number marked as "preferred." Enter a default country code to be added to phone numbers that do not begin with a '+'. To specify a date format enter the [language code](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry) of the desired format. (By default the user's langage will be used.)
 
